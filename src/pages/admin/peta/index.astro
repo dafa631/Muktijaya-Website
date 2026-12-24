@@ -83,7 +83,7 @@ const titikJson = JSON.stringify(titikList);
   <!-- Existing pins list -->
   <div class="mt-8 bg-white rounded-xl border border-border overflow-hidden" style="box-shadow:var(--shadow-sm);">
     <table class="w-full text-sm">
-      <thead style="background:#F8FAFC;">
+      <thead style="background:#F7FAF8;">
         <tr class="border-b border-border">
           <th class="text-left px-4 py-3 font-heading font-semibold">Label</th>
           <th class="text-left px-4 py-3 font-heading font-semibold">Jenis</th>
@@ -100,8 +100,8 @@ const titikJson = JSON.stringify(titikList);
             <td class="px-4 py-3 font-medium">{t.label ?? '-'}</td>
             <td class="px-4 py-3">
               <span class:list={['inline-flex px-2 py-0.5 rounded-full text-xs font-medium',
-                t.jenis === 'wisata'  ? 'bg-cyan-100 text-cyan-700' :
-                t.jenis === 'umkm'   ? 'bg-green-100 text-green-700' : 'bg-blue-100 text-blue-700']}>
+                t.jenis === 'wisata'  ? 'bg-[#E6F0EC] text-[#3D685A]' :
+                t.jenis === 'umkm'   ? 'bg-green-100 text-green-700' : 'bg-[#DCEAE4] text-[#3B5E52]']}>
                 {t.jenis}
               </span>
             </td>
@@ -136,7 +136,7 @@ const titikJson = JSON.stringify(titikList);
     attribution: '© OpenStreetMap contributors'
   }).addTo(map);
 
-  const colors = { wisata: '#4E8A75', umkm: '#15803D', potensi: '#689484' };
+  const colors = { wisata: '#518573', umkm: '#3F6E5C', potensi: '#689484' };
   titiks.forEach(t => {
     const icon = L.circleMarker([t.lat, t.lng], {
       radius: 8, fillColor: colors[t.jenis] ?? '#666', color: '#fff',

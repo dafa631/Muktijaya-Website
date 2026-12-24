@@ -114,7 +114,7 @@ const finalBerita = beritaList.length > 0
       set:html={hero?.content_html ?? '<p>Desa pesisir di Kecamatan Simpenan, Sukabumi, gerbang menuju Geopark Ciletuh-Palabuhanratu. Pantai sepanjang 4 km, kearifan lokal, dan UMKM warga yang terus berkembang.</p>'}
     />
     <div class="flex flex-wrap gap-3 mt-6">
-      <a href="/wisata" class="inline-flex items-center gap-2 bg-accent hover:bg-[#0a7d88] text-white font-heading font-semibold px-5 py-3 rounded-lg transition-colors min-h-[44px]">
+      <a href="/wisata" class="inline-flex items-center gap-2 bg-accent hover:bg-[#3D685A] text-white font-heading font-semibold px-5 py-3 rounded-lg transition-colors min-h-[44px]">
         <i data-lucide="compass" class="w-5 h-5"></i> Mulai Jelajahi
       </a>
       <a href="/peta" class="inline-flex items-center gap-2 bg-white/15 hover:bg-white/25 backdrop-blur text-white font-heading font-semibold px-5 py-3 rounded-lg transition-colors border border-white/30 min-h-[44px]">
@@ -136,7 +136,7 @@ const finalBerita = beritaList.length > 0
       ].map(tile => (
         <a
           href={tile.href}
-          class="tile group relative block rounded-2xl overflow-hidden h-44 sm:h-56 shadow-[0_4px_10px_rgba(15,36,51,.08)] hover:shadow-[0_16px_32px_rgba(15,36,51,.16)] transition-shadow"
+          class="tile group relative block rounded-2xl overflow-hidden h-44 sm:h-56 shadow-[0_4px_10px_rgba(31,51,44,.08)] hover:shadow-[0_16px_32px_rgba(31,51,44,.16)] transition-shadow"
         >
           <img
             src={tile.img}
@@ -168,7 +168,7 @@ const finalBerita = beritaList.length > 0
 </section>
 
 <!-- ── Hal yang Bisa Dilakukan (1 big + 2 small cards) ──────────── -->
-<section class="py-10 pb-16" style="background-color: #F8FAFC;" aria-labelledby="aktivitas-heading">
+<section class="py-10 pb-16" style="background-color: #F7FAF8;" aria-labelledby="aktivitas-heading">
   <div class="mx-auto max-w-[1152px] px-4 sm:px-6">
     <div class="flex items-end justify-between mb-6">
       <h2 id="aktivitas-heading" class="font-heading font-extrabold text-2xl sm:text-3xl text-primary">Hal yang Bisa Dilakukan</h2>
@@ -179,7 +179,7 @@ const finalBerita = beritaList.length > 0
     <div class="grid lg:grid-cols-2 gap-6">
       <!-- Big card (left) -->
       <a href={`/wisata/${finalWisata[0]?.slug ?? 'pantai-loji'}`}
-         class="group relative block rounded-2xl overflow-hidden h-80 lg:h-full min-h-[20rem] shadow-[0_4px_10px_rgba(15,36,51,.08)] hover:shadow-[0_16px_32px_rgba(15,36,51,.16)] transition-shadow">
+         class="group relative block rounded-2xl overflow-hidden h-80 lg:h-full min-h-[20rem] shadow-[0_4px_10px_rgba(31,51,44,.08)] hover:shadow-[0_16px_32px_rgba(31,51,44,.16)] transition-shadow">
         <img
           src={finalWisata[0]?.img || '/images/pantai_loji.png'}
           alt={finalWisata[0]?.nama ?? 'Pantai Loji'}
@@ -196,7 +196,7 @@ const finalBerita = beritaList.length > 0
       <!-- Two small cards (right) -->
       <div class="grid sm:grid-cols-2 gap-6">
         <a href={`/wisata/${finalWisata[1]?.slug ?? 'danau-talanca'}`}
-           class="group block bg-white border border-line rounded-2xl overflow-hidden shadow-[0_4px_10px_rgba(15,36,51,.08)] hover:shadow-[0_16px_32px_rgba(15,36,51,.16)] hover:border-accent transition-all">
+           class="group block bg-white border border-line rounded-2xl overflow-hidden shadow-[0_4px_10px_rgba(31,51,44,.08)] hover:shadow-[0_16px_32px_rgba(31,51,44,.16)] hover:border-accent transition-all">
           <div class="aspect-[4/3] overflow-hidden">
             <img
               src={finalWisata[1]?.img || '/images/karang_sari.png'}
@@ -206,13 +206,13 @@ const finalBerita = beritaList.length > 0
             />
           </div>
           <div class="p-5">
-            <span class="text-[13px] font-heading font-semibold px-2.5 py-1 rounded-full bg-[#E0F5F7] text-[#0A6B74]">{finalWisata[1]?.tag ?? 'Budaya'}</span>
+            <span class="text-[13px] font-heading font-semibold px-2.5 py-1 rounded-full bg-[#E6F0EC] text-[#3D685A]">{finalWisata[1]?.tag ?? 'Budaya'}</span>
             <h3 class="font-heading font-bold text-lg text-ink mt-2 group-hover:text-primary transition-colors">{finalWisata[1]?.nama ?? 'Danau Talanca'}</h3>
             <p class="text-sm text-muted mt-1">{finalWisata[1]?.desc ?? 'Danau 20 hektar untuk wisata air dan perikanan.'}</p>
           </div>
         </a>
         <a href={`/wisata/${finalWisata[2]?.slug ?? 'geopark-ciletuh'}`}
-           class="group block bg-white border border-line rounded-2xl overflow-hidden shadow-[0_4px_10px_rgba(15,36,51,.08)] hover:shadow-[0_16px_32px_rgba(15,36,51,.16)] hover:border-accent transition-all">
+           class="group block bg-white border border-line rounded-2xl overflow-hidden shadow-[0_4px_10px_rgba(31,51,44,.08)] hover:shadow-[0_16px_32px_rgba(31,51,44,.16)] hover:border-accent transition-all">
           <div class="aspect-[4/3] overflow-hidden">
             <img
               src={finalWisata[2]?.img || '/images/geopark_ciletuh.png'}
@@ -222,7 +222,7 @@ const finalBerita = beritaList.length > 0
             />
           </div>
           <div class="p-5">
-            <span class="text-[13px] font-heading font-semibold px-2.5 py-1 rounded-full bg-[#E0F5F7] text-[#0A6B74]">{finalWisata[2]?.tag ?? 'Alam'}</span>
+            <span class="text-[13px] font-heading font-semibold px-2.5 py-1 rounded-full bg-[#E6F0EC] text-[#3D685A]">{finalWisata[2]?.tag ?? 'Alam'}</span>
             <h3 class="font-heading font-bold text-lg text-ink mt-2 group-hover:text-primary transition-colors">{finalWisata[2]?.nama ?? 'Geopark Ciletuh'}</h3>
             <p class="text-sm text-muted mt-1">{finalWisata[2]?.desc ?? 'Pintu masuk kawasan Geopark Ciletuh-Palabuhanratu.'}</p>
           </div>
@@ -256,7 +256,7 @@ const finalBerita = beritaList.length > 0
                 loading="lazy"
               />
             ) : (
-              <div class="w-full h-full" style="background: linear-gradient(135deg, #4E8A75, #15803D);"></div>
+              <div class="w-full h-full" style="background: linear-gradient(135deg, #518573, #3F6E5C);"></div>
             )}
           </a>
           <div class="p-4 flex flex-col flex-1">
@@ -303,9 +303,9 @@ const finalBerita = beritaList.length > 0
       </p>
       <div class="flex flex-wrap gap-4 mt-6">
         {[
-          { icon: 'palmtree', label: `${petaCountByJenis.wisata ?? 0} Wisata`, color: '#4E8A75' },
-          { icon: 'store', label: `${petaCountByJenis.umkm ?? 0} UMKM`, color: '#15803D' },
-          { icon: 'sprout', label: `${petaCountByJenis.potensi ?? 0} Potensi`, color: '#F4EBDD' },
+          { icon: 'palmtree', label: `${petaCountByJenis.wisata ?? 0} Wisata`, color: '#518573' },
+          { icon: 'store', label: `${petaCountByJenis.umkm ?? 0} UMKM`, color: '#3F6E5C' },
+          { icon: 'sprout', label: `${petaCountByJenis.potensi ?? 0} Potensi`, color: '#F3EFE7' },
         ].map(item => (
           <span class="flex items-center gap-2 text-sm text-white/80">
             <i data-lucide={item.icon} class="w-4 h-4" style={`color:${item.color}`}></i>
@@ -313,7 +313,7 @@ const finalBerita = beritaList.length > 0
           </span>
         ))}
       </div>
-      <a href="/peta" class="inline-flex items-center gap-2 mt-6 bg-accent hover:bg-[#0a7d88] text-white font-heading font-semibold px-5 py-3 rounded-lg transition-colors min-h-[44px]">
+      <a href="/peta" class="inline-flex items-center gap-2 mt-6 bg-accent hover:bg-[#3D685A] text-white font-heading font-semibold px-5 py-3 rounded-lg transition-colors min-h-[44px]">
         <i data-lucide="map" class="w-5 h-5"></i> Buka Peta Interaktif
       </a>
     </div>
@@ -321,7 +321,7 @@ const finalBerita = beritaList.length > 0
 </section>
 
 <!-- ── Berita Terbaru ───────────────────────────────────────── -->
-<section class="py-12 md:py-16" style="background-color: #F8FAFC;" aria-labelledby="berita-heading">
+<section class="py-12 md:py-16" style="background-color: #F7FAF8;" aria-labelledby="berita-heading">
   <div class="mx-auto max-w-[1152px] px-4 sm:px-6">
     <div class="flex items-end justify-between mb-6">
       <div>
@@ -334,7 +334,7 @@ const finalBerita = beritaList.length > 0
     </div>
     <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
       {finalBerita.map(b => (
-        <a href={`/berita/${b.slug}`} class="group block bg-white border border-line rounded-2xl overflow-hidden shadow-[0_4px_10px_rgba(15,36,51,.08)] hover:shadow-[0_12px_24px_rgba(15,36,51,.12)] hover:border-accent transition-all">
+        <a href={`/berita/${b.slug}`} class="group block bg-white border border-line rounded-2xl overflow-hidden shadow-[0_4px_10px_rgba(31,51,44,.08)] hover:shadow-[0_12px_24px_rgba(31,51,44,.12)] hover:border-accent transition-all">
           <div class="aspect-[16/9] overflow-hidden">
             {b.img ? (
               <img
@@ -344,7 +344,7 @@ const finalBerita = beritaList.length > 0
                 loading="lazy"
               />
             ) : (
-              <div class="w-full h-full" style="background: linear-gradient(135deg, #689484 0%, #4E8A75 60%, #8AB3A4 100%);"></div>
+              <div class="w-full h-full" style="background: linear-gradient(135deg, #689484 0%, #518573 60%, #8AB3A4 100%);"></div>
             )}
           </div>
           <div class="p-5">

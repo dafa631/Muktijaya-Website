@@ -65,7 +65,7 @@ const displayList = wisataList.length > 0
 <main id="main" class="mx-auto max-w-[1152px] px-4 sm:px-6 py-10">
   <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
     {displayList.map(w => (
-      <article class="group bg-white border border-line rounded-2xl overflow-hidden shadow-[0_4px_10px_rgba(15,36,51,.08)] hover:shadow-[0_12px_24px_rgba(15,36,51,.12)] hover:border-accent transition-all flex flex-col">
+      <article class="group bg-white border border-line rounded-2xl overflow-hidden shadow-[0_4px_10px_rgba(31,51,44,.08)] hover:shadow-[0_12px_24px_rgba(31,51,44,.12)] hover:border-accent transition-all flex flex-col">
         <a href={`/wisata/${w.slug}`} class="block aspect-[16/10] overflow-hidden relative">
           {w.img ? (
             <img
@@ -75,7 +75,7 @@ const displayList = wisataList.length > 0
               loading="lazy"
             />
           ) : (
-            <div class="w-full h-full" style="background: linear-gradient(135deg, #689484, #4E8A75);"></div>
+            <div class="w-full h-full" style="background: linear-gradient(135deg, #689484, #518573);"></div>
           )}
           <span class="absolute top-3 left-3 bg-white/90 backdrop-blur text-primary text-xs font-heading font-semibold px-2.5 py-1 rounded-full">{w.tag}</span>
         </a>

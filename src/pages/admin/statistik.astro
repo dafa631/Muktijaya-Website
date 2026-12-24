@@ -18,14 +18,14 @@ import AdminLayout from '../../components/AdminLayout.astro';
         { label: '30 Hari Terakhir: Kunjungan', value: '-' },
         { label: 'Semua Waktu: Kunjungan', value: '-' },
       ].map(({ label, value }) => (
-        <div class="rounded-xl border border-border p-4" style="background:#F8FAFC;">
+        <div class="rounded-xl border border-border p-4" style="background:#F7FAF8;">
           <p class="text-text-muted text-xs font-heading mb-1">{label}</p>
           <p class="font-heading font-bold text-3xl" style="color:var(--color-primary);">{value}</p>
         </div>
       ))}
     </div>
 
-    <div class="rounded-xl border border-border p-4 text-center" style="background:#F8FAFC; min-height:200px; display:flex; align-items:center; justify-content:center;">
+    <div class="rounded-xl border border-border p-4 text-center" style="background:#F7FAF8; min-height:200px; display:flex; align-items:center; justify-content:center;">
       <div>
         <p class="text-text-muted text-sm">Grafik kunjungan akan tampil di sini setelah deploy ke Cloudflare.</p>
         <a href="https://dash.cloudflare.com" target="_blank" rel="noopener"

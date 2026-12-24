@@ -30,7 +30,7 @@ const deleted = Astro.url.searchParams.get('deleted');
       <div class="p-8 text-center text-text-muted">Belum ada UMKM terdaftar.</div>
     ) : (
       <table class="w-full text-sm">
-        <thead style="background:#F8FAFC;">
+        <thead style="background:#F7FAF8;">
           <tr class="border-b border-border">
             <th class="text-left px-4 py-3 font-heading font-semibold">Nama</th>
             <th class="text-left px-4 py-3 font-heading font-semibold hidden md:table-cell">Kategori</th>
@@ -46,7 +46,7 @@ const deleted = Astro.url.searchParams.get('deleted');
                 <span class:list={['inline-flex px-2 py-0.5 rounded-full text-xs font-medium',
                   u.kategori === 'Kuliner' ? 'bg-orange-100 text-orange-700' :
                   u.kategori === 'Kriya'   ? 'bg-purple-100 text-purple-700' :
-                  u.kategori === 'Jasa'    ? 'bg-blue-100 text-blue-700' : 'bg-green-100 text-green-700']}>
+                  u.kategori === 'Jasa'    ? 'bg-[#DCEAE4] text-[#3B5E52]' : 'bg-green-100 text-green-700']}>
                   {u.kategori}
                 </span>
               </td>

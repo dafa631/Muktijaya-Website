@@ -47,7 +47,7 @@ const restBerita = finalBerita.slice(1);
   {/* Featured article */}
   {featuredBerita && (
     <a href={`/berita/${featuredBerita.slug}`}
-       class="group grid md:grid-cols-2 gap-0 items-stretch bg-white border border-line rounded-2xl overflow-hidden shadow-[0_4px_10px_rgba(15,36,51,.08)] hover:shadow-[0_12px_24px_rgba(15,36,51,.12)] hover:border-accent transition-all mt-6">
+       class="group grid md:grid-cols-2 gap-0 items-stretch bg-white border border-line rounded-2xl overflow-hidden shadow-[0_4px_10px_rgba(31,51,44,.08)] hover:shadow-[0_12px_24px_rgba(31,51,44,.12)] hover:border-accent transition-all mt-6">
       <div class="aspect-[16/10] md:aspect-auto overflow-hidden">
         {featuredBerita.img ? (
           <img
@@ -57,11 +57,11 @@ const restBerita = finalBerita.slice(1);
             loading="eager"
           />
         ) : (
-          <div class="w-full h-full min-h-[200px]" style="background: linear-gradient(135deg, #689484 0%, #4E8A75 60%, #8AB3A4 100%);"></div>
+          <div class="w-full h-full min-h-[200px]" style="background: linear-gradient(135deg, #689484 0%, #518573 60%, #8AB3A4 100%);"></div>
         )}
       </div>
       <div class="p-6 sm:p-8 flex flex-col justify-center">
-        <span class="text-[13px] font-heading font-semibold px-2.5 py-1 rounded-full bg-[#E0F5F7] text-[#0A6B74] w-max">Terbaru</span>
+        <span class="text-[13px] font-heading font-semibold px-2.5 py-1 rounded-full bg-[#E6F0EC] text-[#3D685A] w-max">Terbaru</span>
         <time class="text-sm text-muted mt-3">
           {featuredBerita.published_at ? formatTanggal(featuredBerita.published_at) : ''}
         </time>
@@ -81,12 +81,12 @@ const restBerita = finalBerita.slice(1);
     <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 mt-6">
       {restBerita.map(b => (
         <a href={`/berita/${b.slug}`}
-           class="group block bg-white border border-line rounded-2xl overflow-hidden shadow-[0_4px_10px_rgba(15,36,51,.08)] hover:shadow-[0_12px_24px_rgba(15,36,51,.12)] hover:border-accent transition-all">
+           class="group block bg-white border border-line rounded-2xl overflow-hidden shadow-[0_4px_10px_rgba(31,51,44,.08)] hover:shadow-[0_12px_24px_rgba(31,51,44,.12)] hover:border-accent transition-all">
           <div class="aspect-[16/9] overflow-hidden">
             {b.img ? (
               <img src={b.img} alt={b.judul} class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" />
             ) : (
-              <div class="w-full h-full" style="background: linear-gradient(135deg, #689484 0%, #4E8A75 60%, #8AB3A4 100%);"></div>
+              <div class="w-full h-full" style="background: linear-gradient(135deg, #689484 0%, #518573 60%, #8AB3A4 100%);"></div>
             )}
           </div>
           <div class="p-5">

@@ -37,12 +37,12 @@ const finalCounts = titikList.length > 0
 
   <div class="grid lg:grid-cols-[280px_1fr] gap-5 mt-5">
     <!-- Filter panel -->
-    <aside class="bg-white border border-line rounded-2xl p-5 h-max shadow-[0_4px_10px_rgba(15,36,51,.08)]">
+    <aside class="bg-white border border-line rounded-2xl p-5 h-max shadow-[0_4px_10px_rgba(31,51,44,.08)]">
       <h2 class="font-heading font-semibold text-ink">Tampilkan</h2>
       <div class="space-y-2 mt-3">
         {[
-          { type: 'wisata', label: 'Wisata', icon: 'palmtree', color: '#4E8A75', count: finalCounts.wisata },
-          { type: 'umkm', label: 'UMKM', icon: 'store', color: '#15803D', count: finalCounts.umkm },
+          { type: 'wisata', label: 'Wisata', icon: 'palmtree', color: '#518573', count: finalCounts.wisata },
+          { type: 'umkm', label: 'UMKM', icon: 'store', color: '#3F6E5C', count: finalCounts.umkm },
           { type: 'potensi', label: 'Potensi', icon: 'sprout', color: '#689484', count: finalCounts.potensi },
         ].map(item => (
           <label class="flex items-center gap-3 p-2 rounded-lg hover:bg-sand cursor-pointer">
@@ -71,7 +71,7 @@ const finalCounts = titikList.length > 0
     </aside>
 
     <!-- Map -->
-    <div id="peta-map" class="rounded-2xl overflow-hidden border border-line shadow-[0_4px_12px_rgba(15,36,51,.10)]" style="height: min(70vh, 640px); z-index: 0;"></div>
+    <div id="peta-map" class="rounded-2xl overflow-hidden border border-line shadow-[0_4px_12px_rgba(31,51,44,.10)]" style="height: min(70vh, 640px); z-index: 0;"></div>
   </div>
 </main>
 
@@ -87,7 +87,7 @@ const finalCounts = titikList.length > 0
   map.on('focus', () => map.scrollWheelZoom.enable());
   map.on('blur', () => map.scrollWheelZoom.disable());
 
-  const COLORS = { wisata: '#4E8A75', umkm: '#15803D', potensi: '#689484' };
+  const COLORS = { wisata: '#518573', umkm: '#3F6E5C', potensi: '#689484' };
   const LINK = { wisata: '/wisata/', umkm: '/umkm/', potensi: '/potensi' };
 
   const points = JSON.parse(finalJson);
@@ -104,7 +104,7 @@ const finalCounts = titikList.length > 0
     });
     const href = p.jenis === 'potensi' ? '/potensi' : (LINK[p.jenis] ?? '/') + p.linked_slug;
     L.marker([p.lat, p.lng], { icon, title: p.label })
-      .bindPopup(`<h3 style="font-family:Lexend,sans-serif;font-weight:700;color:#689484;margin:0 0 4px">${p.label}</h3><p style="margin:0 0 6px;color:#475569;font-size:.85rem">${p.desc ?? ''}</p><a href="${href}" style="color:#4E8A75;font-weight:600;font-size:.85rem">Lihat detail →</a>`)
+      .bindPopup(`<h3 style="font-family:Lexend,sans-serif;font-weight:700;color:#689484;margin:0 0 4px">${p.label}</h3><p style="margin:0 0 6px;color:#4E6B61;font-size:.85rem">${p.desc ?? ''}</p><a href="${href}" style="color:#518573;font-weight:600;font-size:.85rem">Lihat detail →</a>`)
       .addTo(layers[p.jenis] ?? layers.wisata);
   });
 
