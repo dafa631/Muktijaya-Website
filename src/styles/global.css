@@ -4,22 +4,22 @@
   /* ─── Spacing multiplier (CRITICAL for TW4) ─── */
   --spacing: 0.25rem;
 
-  /* ─── Official Maritime Color Palette ─── */
-  --color-primary: #0E4A6E;
-  --color-primary-dark: #0A3650;
-  --color-primaryDark: #0A3650;
-  --color-accent: #0E9AA7;
-  --color-cta: #15803D;
-  --color-ctaDark: #126B33;
-  --color-sand: #F4EBDD;
-  --color-bg: #F8FAFC;
+  /* ─── Official Sage Green Color Palette (#689484) ─── */
+  --color-primary: #689484;
+  --color-primary-dark: #4A7063;
+  --color-primaryDark: #4A7063;
+  --color-accent: #4E8A75;
+  --color-cta: #2F7D57;
+  --color-ctaDark: #246344;
+  --color-sand: #F3EFE7;
+  --color-bg: #F7FAF8;
   --color-surface: #FFFFFF;
-  --color-text: #0F2433;
-  --color-ink: #0F2433;
-  --color-text-muted: #475569;
-  --color-muted: #475569;
-  --color-border: #E2E8F0;
-  --color-line: #E2E8F0;
+  --color-text: #182924;
+  --color-ink: #182924;
+  --color-text-muted: #4B615A;
+  --color-muted: #4B615A;
+  --color-border: #DCE5E1;
+  --color-line: #DCE5E1;
 
   /* ─── Container / max-width scale ─── */
   --max-w-container: 1152px;
@@ -87,16 +87,16 @@
 
 /* ─── CSS Custom Properties (for runtime access) ─── */
 :root {
-  --color-primary: #0E4A6E;
-  --color-primary-dark: #0A3650;
-  --color-accent: #0E9AA7;
-  --color-cta: #15803D;
-  --color-sand: #F4EBDD;
-  --color-bg: #F8FAFC;
+  --color-primary: #689484;
+  --color-primary-dark: #4A7063;
+  --color-accent: #4E8A75;
+  --color-cta: #2F7D57;
+  --color-sand: #F3EFE7;
+  --color-bg: #F7FAF8;
   --color-surface: #FFFFFF;
-  --color-text: #0F2433;
-  --color-text-muted: #475569;
-  --color-border: #E2E8F0;
+  --color-text: #182924;
+  --color-text-muted: #4B615A;
+  --color-border: #DCE5E1;
 
   --space-xs: 4px;
   --space-sm: 8px;

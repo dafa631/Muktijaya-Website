@@ -41,9 +41,9 @@ const finalCounts = titikList.length > 0
       <h2 class="font-heading font-semibold text-ink">Tampilkan</h2>
       <div class="space-y-2 mt-3">
         {[
-          { type: 'wisata', label: 'Wisata', icon: 'palmtree', color: '#0E9AA7', count: finalCounts.wisata },
+          { type: 'wisata', label: 'Wisata', icon: 'palmtree', color: '#4E8A75', count: finalCounts.wisata },
           { type: 'umkm', label: 'UMKM', icon: 'store', color: '#15803D', count: finalCounts.umkm },
-          { type: 'potensi', label: 'Potensi', icon: 'sprout', color: '#0E4A6E', count: finalCounts.potensi },
+          { type: 'potensi', label: 'Potensi', icon: 'sprout', color: '#689484', count: finalCounts.potensi },
         ].map(item => (
           <label class="flex items-center gap-3 p-2 rounded-lg hover:bg-sand cursor-pointer">
             <input type="checkbox" class="filter-check w-4 h-4 rounded text-accent" data-type={item.type} checked />
@@ -87,7 +87,7 @@ const finalCounts = titikList.length > 0
   map.on('focus', () => map.scrollWheelZoom.enable());
   map.on('blur', () => map.scrollWheelZoom.disable());
 
-  const COLORS = { wisata: '#0E9AA7', umkm: '#15803D', potensi: '#0E4A6E' };
+  const COLORS = { wisata: '#4E8A75', umkm: '#15803D', potensi: '#689484' };
   const LINK = { wisata: '/wisata/', umkm: '/umkm/', potensi: '/potensi' };
 
   const points = JSON.parse(finalJson);
@@ -104,7 +104,7 @@ const finalCounts = titikList.length > 0
     });
     const href = p.jenis === 'potensi' ? '/potensi' : (LINK[p.jenis] ?? '/') + p.linked_slug;
     L.marker([p.lat, p.lng], { icon, title: p.label })
-      .bindPopup(`<h3 style="font-family:Lexend,sans-serif;font-weight:700;color:#0E4A6E;margin:0 0 4px">${p.label}</h3><p style="margin:0 0 6px;color:#475569;font-size:.85rem">${p.desc ?? ''}</p><a href="${href}" style="color:#0E9AA7;font-weight:600;font-size:.85rem">Lihat detail →</a>`)
+      .bindPopup(`<h3 style="font-family:Lexend,sans-serif;font-weight:700;color:#689484;margin:0 0 4px">${p.label}</h3><p style="margin:0 0 6px;color:#475569;font-size:.85rem">${p.desc ?? ''}</p><a href="${href}" style="color:#4E8A75;font-weight:600;font-size:.85rem">Lihat detail →</a>`)
       .addTo(layers[p.jenis] ?? layers.wisata);
   });
 

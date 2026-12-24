@@ -136,7 +136,7 @@ const titikJson = JSON.stringify(titikList);
     attribution: '© OpenStreetMap contributors'
   }).addTo(map);
 
-  const colors = { wisata: '#0E9AA7', umkm: '#15803D', potensi: '#0E4A6E' };
+  const colors = { wisata: '#4E8A75', umkm: '#15803D', potensi: '#689484' };
   titiks.forEach(t => {
     const icon = L.circleMarker([t.lat, t.lng], {
       radius: 8, fillColor: colors[t.jenis] ?? '#666', color: '#fff',
